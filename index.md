@@ -32,7 +32,7 @@ Thank you for choosing and downloading themes created by **SHREYAS PRABHU (SSP D
 
 If you have any questions, feedback, or support inquiries regarding any theme designed by **SHREYAS PRABHU (SSP DESIGN)**, please feel free to reach out:
 
-<div style="background-color: #f8fafc; border-left: 4px solid #3b82f6; padding: 15px 20px; border-radius: 6px; color: #1e293b;"> <p style="margin: 5px 0;"><strong>Developer / Designer:</strong> SHREYAS PRABHU</p> <p style="margin: 5px 0;"><strong>Brand / Studio:</strong> SSP DESIGN</p> <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a> <em>(Replace with your support email)</em></p> <p style="margin: 5px 0;"><strong>Samsung Galaxy Store:</strong> <a href="https://galaxystore.samsung.com" target="\_blank">Search for "SSP DESIGN"</a></p> </div>
+<div style="background-color: #f8fafc; border-left: 4px solid #3b82f6; padding: 15px 20px; border-radius: 6px; color: #1e293b;"> <p style="margin: 5px 0;"><strong>Developer / Designer:</strong> SHREYAS PRABHU</p> <p style="margin: 5px 0;"><strong>Brand / Studio:</strong> SSP DESIGN</p> <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:xperiadevssp@gmail.com">your-email@example.com</a> <em>(Replace with your support email)</em></p> <p style="margin: 5px 0;"><strong>Samsung Galaxy Store:</strong> <a href="https://apps.samsung.com/theme/SellerProductList.as?id=000000000717" target="\_blank">Search for "SSP DESIGN"</a></p> </div>
 
 <br>
 
